@@ -37,7 +37,7 @@ verified convergence guarantees (Barles-Souganidis theorem).
 - **Equilibrium analysis**: ε-Nash verification, Price of Anarchy, comparative statics, stability
 - **Price impact**: extract ΔS(Q) from equilibrium; fit power-law exponent δ; compare to √Q law
 - **Calibration**: fit parameters to synthetic or empirical LOB data via DE + Nelder-Mead
-- **Convergence study**: verified O(Δx^{1.3–1.6}) convergence on refined grids
+- **Convergence study**: self-convergence against the finest grid (`experiments/run_convergence_study.py`): pairwise spatial rates 1.18 and 1.55, fitted rate 1.37; temporal rates 1.22 and 1.59, fitted 1.40. Errors are measured against a finer reference solution, not an exact one, which typically overstates the rate; backward Euler in time should be first order
 - **478 tests** across all modules
 
 ---
